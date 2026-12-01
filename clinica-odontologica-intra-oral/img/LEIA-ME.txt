@@ -1,0 +1,10 @@
+Fotos reais do negócio (pedir ao próprio negócio; não usar fotos do Google ou do Instagram sem autorização).
+
+Arquivos esperados nesta pasta:
+- img/hero.jpg        foto principal do topo (vertical, 4:5)
+- img/sobre.jpg       foto do espaço ou da equipe (vertical, 3:4)
+- img/trabalho-1.jpg ... img/trabalho-10.jpg   fotos da galeria (verticais, 3:4)
+
+Em cada espaço do index.html há um comentário <!-- foto: img/... --> indicando o arquivo.
+Para usar a foto, troque o <div class="ph"> logo depois do comentário por:
+<img src="img/arquivo.jpg" alt="descrição da foto" loading="lazy" style="width:100%;height:100%;object-fit:cover">
