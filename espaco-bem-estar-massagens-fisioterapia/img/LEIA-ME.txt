@@ -1,0 +1,17 @@
+Fotos de Espaço bem estar massagens Fisioterapia
+=====================================
+
+As imagens desta prévia são ilustrativas (gradientes e ícones). Nenhuma foto foi
+copiada do Google, do Instagram ou de outra rede do negócio.
+
+Quando o próprio negócio enviar as fotos, salve nesta pasta com estes nomes:
+
+  img/hero.jpg          foto principal do topo (vertical, 4:5, ~1200 px de altura)
+  img/sobre.jpg         foto do espaço ou da profissional (vertical, 3:4)
+  img/trabalho-1.jpg    fotos da galeria (verticais, 3:4)
+  ...
+  img/trabalho-10.jpg
+
+Em index.html, cada espaço de foto tem um comentário <!-- FOTO: ... --> dizendo
+qual arquivo entra ali. Troque a <div class="ph ..."> por <img src="..." alt="...">.
+Use fotos leves (.jpg ou .webp, até ~300 KB cada).
