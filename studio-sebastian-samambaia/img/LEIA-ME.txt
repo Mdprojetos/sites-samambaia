@@ -1,0 +1,15 @@
+Fotos de Studio Sebastian
+=====================================
+
+Nesta prévia, todos os espaços de foto usam imagens ilustrativas (gradientes e ícones).
+Nenhuma foto foi copiada do Google, do Instagram ou de outra rede.
+As fotos reais devem ser enviadas pelo próprio negócio e salvas nesta pasta com estes nomes:
+
+  img/hero.jpg          foto principal do topo (vertical, 4:5)
+  img/sobre.jpg         foto do espaço ou da equipe (vertical, 4:5)
+  img/espaco-1.jpg      ambiente 1 (quadrada)
+  img/espaco-2.jpg      ambiente 2 (quadrada)
+  img/trabalho-1.jpg … img/trabalho-10.jpg   galeria (vertical, 3:4)
+
+No index.html, cada espaço tem um comentário <!-- ... --> indicando o arquivo.
+Para trocar, substitua o <div class="ph"> pelo <img src="img/ARQUIVO.jpg" alt="descrição"> correspondente.
