@@ -1,0 +1,16 @@
+Fotos de Lumière Odontologia Especializada
+=====================================
+Nesta prévia todos os espaços de foto usam ilustrações neutras (gradientes e ícones).
+Nenhuma foto foi copiada do Google, do Instagram ou de outra rede do negócio.
+As fotos reais devem ser enviadas pelo próprio negócio, com autorização de quem aparece nelas.
+
+Arquivos que entram aqui (JPG ou WEBP, até ~300 KB cada):
+- img/hero.jpg       foto principal do topo (vertical, 4:5)
+- img/sobre.jpg      profissional ou equipe (vertical, 3:4)
+- img/espaco-1.jpg   ambiente (quadrada)
+- img/espaco-2.jpg   ambiente (quadrada)
+- img/trabalho-1.jpg ... img/trabalho-10.jpg  galeria de trabalhos (vertical, 3:4)
+
+No index.html, cada espaço tem um comentário <!-- FOTO: img/... -->.
+Para usar a foto, troque o <div class="ph ...">...</div> logo depois do comentário por
+<img src="img/arquivo.jpg" alt="descrição da foto" loading="lazy" style="width:100%;height:100%;object-fit:cover">.
