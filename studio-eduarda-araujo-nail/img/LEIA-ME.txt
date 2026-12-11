@@ -1,0 +1,16 @@
+Fotos da prévia
+===============
+
+A prévia usa ilustrações neutras no lugar das fotos. Nenhuma foto foi copiada
+do Google, do Instagram ou de outra rede. As fotos reais devem ser enviadas
+pelo próprio negócio.
+
+Coloque nesta pasta (de preferência .jpg ou .webp, até ~300 KB cada):
+
+  img/hero.jpg          foto principal do topo (vertical, 4:5)
+  img/sobre.jpg         foto do espaço ou da profissional (vertical, 3:4)
+  img/trabalho-1.jpg    a img/trabalho-10.jpg   fotos de trabalhos/ambiente (verticais, 3:4)
+
+No index.html, cada espaço de foto tem um comentário <!-- FOTO img/... --> dizendo
+qual arquivo entra ali. Troque o bloco <div class="ph" ...> por
+<img src="img/arquivo.jpg" alt="descrição da foto">.
