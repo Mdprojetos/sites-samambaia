@@ -1,0 +1,17 @@
+Fotos do site — Elevittá Saúde
+
+Esta prévia NÃO usa fotos do Google, do Instagram nem de outras redes. Todos os espaços
+de foto mostram imagens ilustrativas neutras (gradientes e ícones).
+
+Quando o próprio negócio enviar as fotos (com autorização de uso), salve nesta pasta:
+
+  img/hero.jpg          foto principal (topo do site, formato vertical 4:5)
+  img/sobre.jpg         foto do espaço ou da equipe (seção "Sobre", vertical 4:5)
+  img/trabalho-1.jpg    galeria (formato vertical 3:4)
+  img/trabalho-2.jpg
+  ...
+  img/trabalho-10.jpg
+
+No index.html, cada espaço tem um comentário <!-- foto: img/... --> indicando o arquivo.
+Troque o bloco com classe "ph" por <img src="img/arquivo.jpg" alt="descrição da foto">.
+Use fotos em .jpg ou .webp com até ~300 KB cada.
